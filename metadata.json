@@ -1,0 +1,8 @@
+{
+  "name": "MineGuard Edge Lab — Underground Mine Gas Hazard Warning",
+  "description": "Real-time edge-AI telemetry simulation, IF/THEN hazard decision engine, bandwidth/latency analyzer, Module 3 mapping, and academic viva workbench for underground mine gas safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
